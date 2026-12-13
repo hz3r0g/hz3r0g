@@ -25,4 +25,6 @@ The image comparison covers builds #6 and #7. The header check covers builds #8 
 ## Team projects
 
 - **[Node.js security fixes](https://github.com/MQuan267/dvna-nodejs-secure-a1-a6)** · I worked on user search and connectivity fixes in DVNA, a deliberately vulnerable Express app. Our team covered six OWASP Top 10 (2017) categories.
-- **[Encrypted health records](https://github.com/hz3r0g/NT219_PROJECT)** · We built a Python prototype that uses ciphertext-policy attribute-based encryption (CP-ABE) to control which staff members can decrypt a record.
+- **[Encrypted health records](https://github.com/hz3r0g/cp-abe-health-records)** · We built a Python prototype that uses ciphertext-policy attribute-based encryption (CP-ABE) to control which staff members can decrypt a record.
+- **[Cinema Ticket Booking](https://github.com/hz3r0g/cinema-ticket-booking)** · We built a web app for browsing films and booking tickets online.
+- **[Wreck-It-Ship](https://github.com/hz3r0g/wreck-it-ship)** · We built a two-player online game in Unity and C# with turn-based matches.
